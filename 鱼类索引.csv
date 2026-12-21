@@ -1,0 +1,206 @@
+编号,地图,原英文名,中文名,学名,纲,目,亚目,科,属,分类口径说明,采用状态,鉴定信心
+1,地中海,Atlantic Bonito,狐鲣,Sarda sarda,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲭亚目 Scombroidei,鲭科 Scombridae,Sarda,现行 CoF 分类总表列于 鲭亚目 Scombroidei。,A · 高把握采用,高
+2,地中海,Sardine,欧洲沙丁鱼,Sardina pilchardus,辐鳍鱼纲 Actinopteri,鲱形目 Clupeiformes,鲱亚目 Clupeoidei,鲥科 Alosidae,Sardina,现行 CoF 分类总表列于 鲱亚目 Clupeoidei。,A · 高把握采用,中高
+3,地中海,Salema,叉牙鲷,Sarpa salpa,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,鲷科 Sparidae,Sarpa,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,A · 高把握采用,高
+4,地中海,Garfish,颌针鱼（鹤鱵）,Belone belone,辐鳍鱼纲 Actinopteri,颌针鱼目 Beloniformes,未分亚目 —,颌针鱼科 Belonidae,Belone,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,A · 高把握采用,高
+5,地中海,Flying Fish,异尾须唇飞鱼（候选）,Cheilopogon cf. heterurus,辐鳍鱼纲 Actinopteri,颌针鱼目 Beloniformes,未分亚目 —,飞鱼科 Exocoetidae,Cheilopogon,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,C · 保留候选/属级,中低
+6,地中海,Hake,欧洲无须鳕,Merluccius merluccius,辐鳍鱼纲 Actinopteri,鳕形目 Gadiformes,无须鳕亚目 Merluccioidei,无须鳕科 Merlucciidae,Merluccius,现行 CoF 分类总表列于 无须鳕亚目 Merluccioidei。,A · 高把握采用,中高
+7,地中海,Oceanic puffer,兔头鲀,Lagocephalus lagocephalus,辐鳍鱼纲 Actinopteri,鲀形目 Tetraodontiformes,鲀亚目 Tetraodontoidei,四齿鲀科 Tetraodontidae,Lagocephalus,现行 CoF 分类总表列于 鲀亚目 Tetraodontoidei。,A · 高把握采用,高
+8,地中海,Red Scorpionfish,赤鲉（红鲉）,Scorpaena scrofa,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲉亚目 Scorpaenoidei,鲉科 Scorpaenidae,Scorpaena,现行 CoF 分类总表列于 鲉亚目 Scorpaenoidei。,A · 高把握采用,高
+9,地中海, Parrotfish,异齿鹦鲷,Sparisoma cretense,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,隆头鱼亚目 Labroidei,隆头鱼科 Labridae,Sparisoma,现行 CoF 分类总表列于 隆头鱼亚目 Labroidei。,A · 高把握采用,高
+10,地中海,Yellowfin Tuna,黄鳍金枪鱼,Thunnus albacares,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲭亚目 Scombroidei,鲭科 Scombridae,Thunnus,现行 CoF 分类总表列于 鲭亚目 Scombroidei。,D · 生态展示例外,高
+11,地中海,Mahi-Mahi,鲯鳅,Coryphaena hippurus,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲹亚目 Carangoidei,鲯鳅科 Coryphaenidae,Coryphaena,现行 CoF 分类总表列于 鲹亚目 Carangoidei。,A · 高把握采用,高
+12,地中海,Swordfish,剑鱼,Xiphias gladius,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,眼眶鱼亚目 Menoidei,剑鱼科 Xiphiidae,Xiphias,现行 CoF 分类总表列于 眼眶鱼亚目 Menoidei。,A · 高把握采用,高
+13,阿拉斯加,Rainbow smelt,亚洲胡瓜鱼（候选）,Osmerus cf. dentex,辐鳍鱼纲 Actinopteri,胡瓜鱼目 Osmeriformes,胡瓜鱼亚目 Osmeroidei,胡瓜鱼科 Osmeridae,Osmerus,现行 CoF 分类总表列于 胡瓜鱼亚目 Osmeroidei。,C · 保留候选/属级,中
+14,阿拉斯加,Lake chub,铅鱼,Couesius plumbeus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,雅罗鱼科 Leuciscidae,Couesius,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,B · 合理采用,中
+15,阿拉斯加,Eulachon,太平洋细齿鲑（蜡鱼）,Thaleichthys pacificus,辐鳍鱼纲 Actinopteri,胡瓜鱼目 Osmeriformes,胡瓜鱼亚目 Osmeroidei,胡瓜鱼科 Osmeridae,Thaleichthys,现行 CoF 分类总表列于 胡瓜鱼亚目 Osmeroidei。,B · 合理采用,中
+16,阿拉斯加,Slimy sculpin,黏杜父鱼,Cottus cognatus,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,杜父鱼亚目 Cottoidei,杜父鱼科 Cottidae,Cottus,现行 CoF 分类总表列于 杜父鱼亚目 Cottoidei。,B · 合理采用,中
+17,阿拉斯加,Three-spined stickleback,三刺鱼,Gasterosteus aculeatus,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,刺鱼亚目 Gasterosteoidei,刺鱼科 Gasterosteidae,Gasterosteus,现行 CoF 分类总表列于 刺鱼亚目 Gasterosteoidei。,B · 合理采用,中
+18,阿拉斯加,Trout-perch,加拿大鲑鲈,Percopsis omiscomaycus,辐鳍鱼纲 Actinopteri,鲑鲈目 Percopsiformes,未分亚目 —,鲑鲈科 Percopsidae,Percopsis,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+19,阿拉斯加,Alaska blackfish,阿拉斯加黑鱼,Dallia pectoralis,辐鳍鱼纲 Actinopteri,鲑形目 Salmoniformes,狗鱼亚目 Esocoidei,泥狗鱼科 Umbridae,Dallia,现行 CoF 分类总表列于 狗鱼亚目 Esocoidei。,B · 合理采用,中
+20,阿拉斯加,Least Cisco,小白鲑,Coregonus sardinella,辐鳍鱼纲 Actinopteri,鲑形目 Salmoniformes,鲑亚目 Salmonoidei,鲑科 Salmonidae,Coregonus,现行 CoF 分类总表列于 鲑亚目 Salmonoidei。,B · 合理采用,中
+21,阿拉斯加,Brook lamprey,阿拉斯加叉牙七鳃鳗（候选）,Lethenteron cf. alaskense,七鳃鳗纲 Petromyzonti,七鳃鳗目 Petromyzontiformes,未分亚目 —,七鳃鳗科 Petromyzontidae,Lethenteron,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,C · 保留候选/属级,中
+22,阿拉斯加,Lota lota,江鳕,Lota lota,辐鳍鱼纲 Actinopteri,鳕形目 Gadiformes,鳕亚目 Gadoidei,江鳕科 Lotidae,Lota,现行 CoF 分类总表列于 鳕亚目 Gadoidei。,B · 合理采用,中
+23,阿拉斯加,Shiner perch,墨西哥海鱮,Cymatogaster aggregata,辐鳍鱼纲 Actinopteri,鳚形目 Blenniiformes,未分亚目 —,海鲫科 Embiotocidae,Cymatogaster,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,A · 高把握采用,高
+24,阿拉斯加,Arctic flounder,北极光鲽,Liopsetta glacialis,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲽亚目 Pleuronectoidei,鲽科 Pleuronectidae,Liopsetta,现行 CoF 分类总表列于 鲽亚目 Pleuronectoidei。,B · 合理采用,中
+25,阿拉斯加,Broad whitefish,宽鼻白鲑,Coregonus nasus,辐鳍鱼纲 Actinopteri,鲑形目 Salmoniformes,鲑亚目 Salmonoidei,鲑科 Salmonidae,Coregonus,现行 CoF 分类总表列于 鲑亚目 Salmonoidei。,B · 合理采用,中
+26,阿拉斯加,Sockeye salmon,红大麻哈鱼,Oncorhynchus nerka,辐鳍鱼纲 Actinopteri,鲑形目 Salmoniformes,鲑亚目 Salmonoidei,鲑科 Salmonidae,Oncorhynchus,现行 CoF 分类总表列于 鲑亚目 Salmonoidei。,B · 合理采用,中
+27,阿拉斯加,Sheefish,长颌北鲑（极北鲑）,Stenodus nelma,辐鳍鱼纲 Actinopteri,鲑形目 Salmoniformes,鲑亚目 Salmonoidei,鲑科 Salmonidae,Stenodus,现行 CoF 分类总表列于 鲑亚目 Salmonoidei。,B · 合理采用,中
+28,阿拉斯加,King salmon,大鳞大麻哈鱼（帝王鲑）,Oncorhynchus tshawytscha,辐鳍鱼纲 Actinopteri,鲑形目 Salmoniformes,鲑亚目 Salmonoidei,鲑科 Salmonidae,Oncorhynchus,现行 CoF 分类总表列于 鲑亚目 Salmonoidei。,B · 合理采用,中
+29,波罗的海,Great sand eel,尖头富筋鱼,Hyperoplus lanceolatus,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,鰧亚目 Uranoscopoidei,玉筋鱼科 Ammodytidae,Hyperoplus,现行 CoF 分类总表明确列于隆头鱼目 Labriformes › 鰧亚目 Uranoscopoidei › 玉筋鱼科 Ammodytidae；FishBase 仍沿用鲈形目旧口径。,B · 合理采用,中
+30,波罗的海,Atlantic saury,大西洋秋刀鱼（竹刀鱼）,Scomberesox saurus,辐鳍鱼纲 Actinopteri,颌针鱼目 Beloniformes,未分亚目 —,秋刀鱼科 Scomberesocidae,Scomberesox,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+31,波罗的海,Blue whiting,小鳍鳕（蓝鳕）,Micromesistius poutassou,辐鳍鱼纲 Actinopteri,鳕形目 Gadiformes,鳕亚目 Gadoidei,鳕科 Gadidae,Micromesistius,现行 CoF 分类总表列于 鳕亚目 Gadoidei。,B · 合理采用,中
+32,波罗的海,Fourbeard rockling,四须岩鳕,Enchelyopus cimbrius,辐鳍鱼纲 Actinopteri,鳕形目 Gadiformes,鳕亚目 Gadoidei,Gaidropsaridae（岩鳕类） Gaidropsaridae,Enchelyopus,现行 CoF 分类总表列于 鳕亚目 Gadoidei。,B · 合理采用,中
+33,波罗的海,Shorthorn sculpin,短角床杜父鱼（疣床杜父鱼）,Myoxocephalus scorpius,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,杜父鱼亚目 Cottoidei,杜父鱼科 Cottidae,Myoxocephalus,现行 CoF 分类总表列于 杜父鱼亚目 Cottoidei。,B · 合理采用,中
+34,波罗的海,Stromming,大西洋鲱（波罗的海种群）,Clupea harengus,辐鳍鱼纲 Actinopteri,鲱形目 Clupeiformes,鲱亚目 Clupeoidei,鲱科 Clupeidae,Clupea,现行 CoF 分类总表列于 鲱亚目 Clupeoidei。,B · 合理采用,中
+35,波罗的海,Twait shad,伪西鲱,Alosa fallax,辐鳍鱼纲 Actinopteri,鲱形目 Clupeiformes,鲱亚目 Clupeoidei,鲥科 Alosidae,Alosa,现行 CoF 分类总表列于 鲱亚目 Clupeoidei。,B · 合理采用,中
+36,波罗的海,European eel pout,绵鳚,Zoarces viviparus,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,绵鳚亚目 Zoarcoidei,绵鳚科 Zoarcidae,Zoarces,现行 CoF 分类总表列于 绵鳚亚目 Zoarcoidei。,B · 合理采用,中
+37,波罗的海,Tub gurnard,斑鳍鲂鮄（细鳞绿鳍鱼）,Chelidonichthys lucerna,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲉亚目 Scorpaenoidei,鲂鮄科 Triglidae,Chelidonichthys,现行 CoF 分类总表列于 鲉亚目 Scorpaenoidei。,B · 合理采用,中
+38,波罗的海,Corkwing wrasse,娇扁隆头鱼,Symphodus melops,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,隆头鱼亚目 Labroidei,隆头鱼科 Labridae,Symphodus,现行 CoF 分类总表列于 隆头鱼亚目 Labroidei。,B · 合理采用,中
+39,波罗的海,Flounder,川鲽属未定种,Platichthys sp.,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲽亚目 Pleuronectoidei,鲽科 Pleuronectidae,Platichthys,现行 CoF 分类总表列于 鲽亚目 Pleuronectoidei。,C · 保留候选/属级,中低
+40,波罗的海,Zander,梭鲈,Sander lucioperca,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲈亚目 Percoidei,河鲈科 Percidae,Sander,现行 CoF 分类总表列于 鲈亚目 Percoidei。,B · 合理采用,中
+41,波罗的海,Greater weever,大龙鰧,Trachinus draco,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲈亚目 Percoidei,龙鰧科 Trachinidae,Trachinus,现行 CoF 分类总表列于 鲈亚目 Percoidei。,B · 合理采用,中
+42,波罗的海,Sea trout,褐鳟,Salmo trutta,辐鳍鱼纲 Actinopteri,鲑形目 Salmoniformes,鲑亚目 Salmonoidei,鲑科 Salmonidae,Salmo,现行 CoF 分类总表列于 鲑亚目 Salmonoidei。,B · 合理采用,中
+43,波罗的海,Cod,大西洋鳕,Gadus morhua,辐鳍鱼纲 Actinopteri,鳕形目 Gadiformes,鳕亚目 Gadoidei,鳕科 Gadidae,Gadus,现行 CoF 分类总表列于 鳕亚目 Gadoidei。,B · 合理采用,中
+44,波罗的海,Salmon,大西洋鲑,Salmo salar,辐鳍鱼纲 Actinopteri,鲑形目 Salmoniformes,鲑亚目 Salmonoidei,鲑科 Salmonidae,Salmo,现行 CoF 分类总表列于 鲑亚目 Salmonoidei。,B · 合理采用,中
+45,亚马逊河,Needle jaw,狼牙脂鲤属（小鳞狼牙脂鲤优先候选）,Acestrorhynchus sp.,辐鳍鱼纲 Actinopteri,脂鲤目 Characiformes,脂鲤亚目 Characoidei,狼牙脂鲤科 Acestrorhynchidae,Acestrorhynchus,现行 CoF 分类总表列于 脂鲤亚目 Characoidei。,C · 保留候选/属级,低
+46,亚马逊河,Jacunda,雀斑矛丽鱼（近似种）,Lugubria cf. lenticulata,辐鳍鱼纲 Actinopteri,慈鲷目 Cichliformes,未分亚目 —,慈鲷科 Cichlidae,Lugubria,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,C · 保留候选/属级,中低
+47,亚马逊河,Apapa,黄鳍多齿鳓（候选）,Pellona cf. flavipinnis,辐鳍鱼纲 Actinopteri,鲱形目 Clupeiformes,鲱亚目 Clupeoidei,齿鲱科 Pristigasteridae,Pellona,现行 CoF 分类总表列于 鲱亚目 Clupeoidei。,C · 保留候选/属级,中低
+48,亚马逊河,Aracu,细纹兔脂鲤（候选）,Leporinus cf. fasciatus,辐鳍鱼纲 Actinopteri,脂鲤目 Characiformes,脂鲤亚目 Characoidei,头孔脂鲤科 Anostomidae,Leporinus,现行 CoF 分类总表列于 脂鲤亚目 Characoidei。,C · 保留候选/属级,中
+49,亚马逊河,Jundia,云纹滑油鲶（候选）,Leiarius cf. marmoratus,辐鳍鱼纲 Actinopteri,鲶形目 Siluriformes,鲶亚目 Siluroidei,油鲶科 Pimelodidae,Leiarius,现行 CoF 分类总表列于 鲶亚目 Siluroidei。,C · 保留候选/属级,中高
+50,亚马逊河,Discus,七彩神仙鱼（红纹人工品系外观）,Symphysodon sp.,辐鳍鱼纲 Actinopteri,慈鲷目 Cichliformes,未分亚目 —,慈鲷科 Cichlidae,Symphysodon,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,D · 生态展示例外,低
+51,亚马逊河,Pike cichlid,雀斑矛丽鱼（候选）,Lugubria cf. lenticulata,辐鳍鱼纲 Actinopteri,慈鲷目 Cichliformes,未分亚目 —,慈鲷科 Cichlidae,Lugubria,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,C · 保留候选/属级,中
+52,亚马逊河,Ripsaw catfish,拟陶乐鲶（黑棘鲶）,Oxydoras niger,辐鳍鱼纲 Actinopteri,鲶形目 Siluriformes,鲶亚目 Siluroidei,棘鲶科 Doradidae,Oxydoras,现行 CoF 分类总表列于 鲶亚目 Siluroidei。,B · 合理采用,中
+53,亚马逊河,Piranha,红腹锯鲑脂鲤,Pygocentrus nattereri,辐鳍鱼纲 Actinopteri,脂鲤目 Characiformes,脂鲤亚目 Characoidei,锯脂鲤科 Serrasalmidae,Pygocentrus,现行 CoF 分类总表列于 脂鲤亚目 Characoidei。,B · 合理采用,中
+54,亚马逊河,Bicuda o Picuda,长吻鲍氏脂鲤（候选）,Boulengerella cf. cuvieri,辐鳍鱼纲 Actinopteri,脂鲤目 Characiformes,脂鲤亚目 Characoidei,梭脂鲤科 Ctenoluciidae,Boulengerella,现行 CoF 分类总表列于 脂鲤亚目 Characoidei。,C · 保留候选/属级,中
+55,亚马逊河,Oscar,图丽鱼（地图鱼）,Astronotus ocellatus,辐鳍鱼纲 Actinopteri,慈鲷目 Cichliformes,未分亚目 —,慈鲷科 Cichlidae,Astronotus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+56,亚马逊河,Arawana,亚洲龙鱼（美丽硬仆骨舌鱼，红龙品系外观，候选）,Scleropages cf. formosus,辐鳍鱼纲 Actinopteri,骨舌鱼目 Osteoglossiformes,未分亚目 —,骨舌鱼科 Osteoglossidae,Scleropages,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,D · 生态展示例外,中高
+57,亚马逊河,Matrinxa,亚马逊石脂鲤,Brycon amazonicus,辐鳍鱼纲 Actinopteri,脂鲤目 Characiformes,脂鲤亚目 Characoidei,石脂鲤科（工作译名） Bryconidae,Brycon,现行 CoF 分类总表列于 脂鲤亚目 Characoidei。,B · 合理采用,中
+58,亚马逊河,Stingray,侧头江魟（眼斑淡水魟，候选）,Potamotrygon cf. motoro,软骨鱼纲 Elasmobranchii,鲼形目 Myliobatiformes,未分亚目 —,淡水魟科 Potamotrygonidae,Potamotrygon,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,C · 保留候选/属级,中
+59,亚马逊河,Payara,大胸水狼脂鲤（候选）,Hydrolycus cf. scomberoides,辐鳍鱼纲 Actinopteri,脂鲤目 Characiformes,脂鲤亚目 Characoidei,犬齿脂鲤科 Cynodontidae,Hydrolycus,现行 CoF 分类总表列于 脂鲤亚目 Characoidei。,C · 保留候选/属级,中低
+60,亚马逊河,Redtail Catfish,红尾护头鲿（红尾鲶）,Phractocephalus hemioliopterus,辐鳍鱼纲 Actinopteri,鲶形目 Siluriformes,鲶亚目 Siluroidei,油鲶科 Pimelodidae,Phractocephalus,现行 CoF 分类总表列于 鲶亚目 Siluroidei。,B · 合理采用,中
+61,亚马逊河,Traira,虎利齿脂鲤（复合群候选）,Hoplias cf. malabaricus,辐鳍鱼纲 Actinopteri,脂鲤目 Characiformes,脂鲤亚目 Characoidei,狼脂鲤科 Erythrinidae,Hoplias,现行 CoF 分类总表列于 脂鲤亚目 Characoidei。,C · 保留候选/属级,中低
+62,亚马逊河,Tambaqui,黑盖巨脂鲤,Colossoma macropomum,辐鳍鱼纲 Actinopteri,脂鲤目 Characiformes,脂鲤亚目 Characoidei,锯脂鲤科 Serrasalmidae,Colossoma,现行 CoF 分类总表列于 脂鲤亚目 Characoidei。,B · 合理采用,中
+63,亚马逊河,Tucunare,奥里诺科孔雀鲈（候选，展示名）,Cichla cf. orinocensis,辐鳍鱼纲 Actinopteri,慈鲷目 Cichliformes,未分亚目 —,慈鲷科 Cichlidae,Cichla,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,C · 保留候选/属级,中低
+64,亚马逊河,Alligator gar,鳄雀鳝,Atractosteus spatula,辐鳍鱼纲 Actinopteri,雀鳝目 Lepisosteiformes,未分亚目 —,雀鳝科 Lepisosteidae,Atractosteus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,D · 生态展示例外,中
+65,亚马逊河,Caparari,虎纹鸭嘴鲶,Pseudoplatystoma tigrinum,辐鳍鱼纲 Actinopteri,鲶形目 Siluriformes,鲶亚目 Siluroidei,油鲶科 Pimelodidae,Pseudoplatystoma,现行 CoF 分类总表列于 鲶亚目 Siluroidei。,B · 合理采用,中
+66,亚马逊河,Piraiba,丝条短平口鲶,Brachyplatystoma filamentosum,辐鳍鱼纲 Actinopteri,鲶形目 Siluriformes,鲶亚目 Siluroidei,油鲶科 Pimelodidae,Brachyplatystoma,现行 CoF 分类总表列于 鲶亚目 Siluroidei。,B · 合理采用,中
+67,亚马逊河,Arapaima,巨骨舌鱼（巨巴西骨舌鱼，候选）,Arapaima cf. gigas,辐鳍鱼纲 Actinopteri,骨舌鱼目 Osteoglossiformes,未分亚目 —,巨骨舌鱼科 Arapaimidae,Arapaima,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,C · 保留候选/属级,中
+68,大堡礁,Eastern School Whiting,弗氏鱚（弗氏沙鮻）,Sillago flindersi,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,沙鮻科 Sillaginidae,Sillago,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+69,大堡礁,Yellowfin Bream,澳洲棘鲷（澳洲黑鲷）,Acanthopagrus australis,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,鲷科 Sparidae,Acanthopagrus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+70,大堡礁,Sand Whiting,纤鱚（纤沙鮻）,Sillago ciliata,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,沙鮻科 Sillaginidae,Sillago,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+71,大堡礁,Teraglin,澳洲弱棘石首鱼（展示名）,Atractoscion atelodus,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,石首鱼科 Sciaenidae,Atractoscion,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+72,大堡礁,Estuary Perch,叉尾麦氏鲈,Percalates colonorum,辐鳍鱼纲 Actinopteri,日鲈目 Centrarchiformes,九斑鲈亚目 Percalatoidei,若鲈科 Percalatidae,Percalates,CoF 总表将 Percalates 列为“Percalates-clade”，置于日鲈目 九斑鲈亚目 Percalatoidei；科名沿用 V22 工作口径“若鲈科 Percalatidae”。,D · 生态展示例外,中高
+73,大堡礁,Flathead,宽头鲬（候选）,Platycephalus cf. fuscus,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲉亚目 Scorpaenoidei,鲬科 Platycephalidae,Platycephalus,现行 CoF 分类总表列于 鲉亚目 Scorpaenoidei。,C · 保留候选/属级,中低
+74,大堡礁,Mullet,鲻,Mugil cephalus,辐鳍鱼纲 Actinopteri,鲻形目 Mugiliformes,未分亚目 —,鲻科 Mugilidae,Mugil,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+75,大堡礁,Morwong,耀唇指䱵（候选）,Chirodactylus cf. spectabilis,辐鳍鱼纲 Actinopteri,日鲈目 Centrarchiformes,䱵亚目 Cirrhitioidei,婢䱵科 Latridae,Chirodactylus,现行 CoF 分类总表列于 䱵亚目 Cirrhitioidei。,C · 保留候选/属级,中低
+76,大堡礁,Wahoo,棘鰆,Acanthocybium solandri,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲭亚目 Scombroidei,鲭科 Scombridae,Acanthocybium,现行 CoF 分类总表列于 鲭亚目 Scombroidei。,B · 合理采用,中
+77,大堡礁,Australian Salmon,鳟澳鲈,Arripis trutta,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲭亚目 Scombroidei,澳鲈科（澳洲鲑鲈科） Arripidae,Arripis,现行 CoF 分类总表列于 鲭亚目 Scombroidei。,B · 合理采用,中
+78,大堡礁,Australian Sawtail,小鳞多板盾尾鱼,Prionurus microlepidotus,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,刺尾鱼科 Acanthuridae,Prionurus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+79,大堡礁,Moses Snapper,勒氏笛鲷,Lutjanus russellii,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,笛鲷科 Lutjanidae,Lutjanus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+80,大堡礁,Rock Blackfish,澳洲魢,Girella elevata,辐鳍鱼纲 Actinopteri,日鲈目 Centrarchiformes,鯻亚目 Terapontoidei,魢科（工作译名） Girellidae,Girella,现行 CoF 分类总表列于 鯻亚目 Terapontoidei。,B · 合理采用,中
+81,大堡礁,Gemfish,南短蛇鲭,Rexea solandri,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲭亚目 Scombroidei,蛇鲭科 Gempylidae,Rexea,现行 CoF 分类总表列于 鲭亚目 Scombroidei。,B · 合理采用,中
+82,大堡礁,Blue Groper,绿蓝唇鱼,Achoerodus viridis,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,隆头鱼亚目 Labroidei,隆头鱼科 Labridae,Achoerodus,现行 CoF 分类总表列于 隆头鱼亚目 Labroidei。,B · 合理采用,中
+83,大堡礁,Yellowtail Kingfish,黄尾鰤（黄条鰤）,Seriola lalandi,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲹亚目 Carangoidei,鲹科 Carangidae,Seriola,现行 CoF 分类总表列于 鲹亚目 Carangoidei。,B · 合理采用,中
+84,大堡礁,Hairtail,带鱼（澳洲带鱼优先候选）,Trichiurus cf. australis,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲭亚目 Scombroidei,带鱼科 Trichiuridae,Trichiurus,现行 CoF 分类总表列于 鲭亚目 Scombroidei。,C · 保留候选/属级,中低
+85,大堡礁,Cobia,军曹鱼,Rachycentron canadum,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲹亚目 Carangoidei,军曹鱼科 Rachycentridae,Rachycentron,现行 CoF 分类总表列于 鲹亚目 Carangoidei。,B · 合理采用,中
+86,大堡礁,Blue-Eye Trevalla,南极栉鲳,Hyperoglyphe antarctica,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲳亚目 Stromateoidei,长鲳科 Centrolophidae,Hyperoglyphe,现行 CoF 分类总表列于 鲳亚目 Stromateoidei。,B · 合理采用,中
+87,大堡礁,Longtail Tuna,青干金枪鱼（长腰鲔）,Thunnus tonggol,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲭亚目 Scombroidei,鲭科 Scombridae,Thunnus,现行 CoF 分类总表列于 鲭亚目 Scombroidei。,B · 合理采用,中
+88,大堡礁,Australian spotted mackerel,澳洲马鲛,Scomberomorus munroi,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲭亚目 Scombroidei,鲭科 Scombridae,Scomberomorus,现行 CoF 分类总表列于 鲭亚目 Scombroidei。,B · 合理采用,中
+89,大堡礁,Blue Marlin,蓝枪鱼,Makaira nigricans,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,眼眶鱼亚目 Menoidei,旗鱼科 Istiophoridae,Makaira,现行 CoF 分类总表列于 眼眶鱼亚目 Menoidei。,B · 合理采用,中
+90,大堡礁,Whaler Shark,真鲨属未定种（澳洲俗名 whaler）,Carcharhinus sp.,软骨鱼纲 Elasmobranchii,真鲨目 Carcharhiniformes,真鲨亚目 Carcharhinoidei,真鲨科 Carcharhinidae,Carcharhinus,现行 CoF 分类总表列于 真鲨亚目 Carcharhinoidei。,C · 保留候选/属级,低
+91,佛罗里达,Greater amberjack,杜氏鰤（高体鰤）,Seriola dumerili,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲹亚目 Carangoidei,鲹科 Carangidae,Seriola,现行 CoF 分类总表列于 鲹亚目 Carangoidei。,B · 合理采用,中
+92,佛罗里达,Mutton snapper,双色笛鲷,Lutjanus analis,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,笛鲷科 Lutjanidae,Lutjanus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+93,佛罗里达,Snook,锯盖鱼,Centropomus undecimalis,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,锯盖鱼亚目 Centropomoidei,锯盖鱼科 Centropomidae,Centropomus,现行 CoF 分类总表列于 锯盖鱼亚目 Centropomoidei。,A · 高把握采用,中高
+94,佛罗里达,Redfish,眼斑拟石首鱼,Sciaenops ocellatus,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,石首鱼科 Sciaenidae,Sciaenops,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+95,佛罗里达,Atlantic Croaker,波纹绒须石首鱼,Micropogonias undulatus,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,石首鱼科 Sciaenidae,Micropogonias,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+96,佛罗里达,Hogfish Spotfin,美狐鲷（美普提鱼）,Bodianus pulchellus,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,隆头鱼亚目 Labroidei,隆头鱼科 Labridae,Bodianus,现行 CoF 分类总表列于 隆头鱼亚目 Labroidei。,A · 高把握采用,中高
+97,佛罗里达,Red Lionfish,翱翔蓑鲉（魔鬼蓑鲉）,Pterois volitans,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲉亚目 Scorpaenoidei,鲉科 Scorpaenidae,Pterois,现行 CoF 分类总表列于 鲉亚目 Scorpaenoidei。,B · 合理采用,中
+98,佛罗里达,Atlantic spadefish,大西洋棘白鲳,Chaetodipterus faber,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,白鲳科 Ephippidae,Chaetodipterus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+99,佛罗里达,Red porgy,红赤鲷（红鲷）,Pagrus pagrus,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,鲷科 Sparidae,Pagrus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+100,佛罗里达,Gafftopsail Catfish,海鲿,Bagre marinus,辐鳍鱼纲 Actinopteri,鲶形目 Siluriformes,鲶亚目 Siluroidei,海鲶科 Ariidae,Bagre,现行 CoF 分类总表列于 鲶亚目 Siluroidei。,B · 合理采用,中
+101,佛罗里达,Scrawled filefish,拟态革鲀（长尾革单棘鲀）,Aluterus scriptus,辐鳍鱼纲 Actinopteri,鲀形目 Tetraodontiformes,鳞鲀亚目 Balistoidei,单棘鲀科 Monacanthidae,Aluterus,现行 CoF 分类总表列于 鳞鲀亚目 Balistoidei。,B · 合理采用,中
+102,佛罗里达,Fluke,夏鲆（细齿牙鲆）,Paralichthys dentatus,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲽亚目 Pleuronectoidei,牙鲆科 Paralichthyidae,Paralichthys,现行 CoF 分类总表列于 鲽亚目 Pleuronectoidei。,B · 合理采用,中
+103,佛罗里达,Palometa,谷氏鲳鲹（灰鲳鲹）,Trachinotus goodei,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲹亚目 Carangoidei,鲹科 Carangidae,Trachinotus,现行 CoF 分类总表列于 鲹亚目 Carangoidei。,B · 合理采用,中
+104,佛罗里达,Rainbow Runner,双带鲹,Elagatis bipinnulata,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲹亚目 Carangoidei,鲹科 Carangidae,Elagatis,现行 CoF 分类总表列于 鲹亚目 Carangoidei。,B · 合理采用,中
+105,佛罗里达,Atlantic Tarpon,大西洋大海鲢,Megalops atlanticus,辐鳍鱼纲 Actinopteri,海鲢目 Elopiformes,未分亚目 —,大海鲢科 Megalopidae,Megalops,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+106,佛罗里达,Nassau Grouper,拿骚石斑鱼（眼带石斑鱼）,Epinephelus striatus,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲈亚目 Percoidei,石斑鱼科 Epinephelidae,Epinephelus,现行 CoF 分类总表列于 鲈亚目 Percoidei。,B · 合理采用,中
+107,佛罗里达,Tiger Grouper,虎喙鲈,Mycteroperca tigris,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲈亚目 Percoidei,石斑鱼科 Epinephelidae,Mycteroperca,现行 CoF 分类总表列于 鲈亚目 Percoidei。,B · 合理采用,中
+108,佛罗里达,Asfur angelfish,阿拉伯刺盖鱼,Pomacanthus asfur,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,刺盖鱼科 Pomacanthidae,Pomacanthus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,D · 生态展示例外,中
+109,佛罗里达,Graysby,加勒比九棘鲈,Cephalopholis cruentata,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲈亚目 Percoidei,石斑鱼科 Epinephelidae,Cephalopholis,现行 CoF 分类总表列于 鲈亚目 Percoidei。,B · 合理采用,中
+110,佛罗里达,Great Barracuda,大魣,Sphyraena barracuda,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,锯盖鱼亚目 Centropomoidei,魣科 Sphyraenidae,Sphyraena,现行 CoF 分类总表列于 锯盖鱼亚目 Centropomoidei。,B · 合理采用,中
+111,佛罗里达,King Mackerel,大耳马鲛,Scomberomorus cavalla,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲭亚目 Scombroidei,鲭科 Scombridae,Scomberomorus,现行 CoF 分类总表列于 鲭亚目 Scombroidei。,B · 合理采用,中
+112,佛罗里达,Goliath Grouper,伊氏石斑鱼,Epinephelus itajara,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲈亚目 Percoidei,石斑鱼科 Epinephelidae,Epinephelus,现行 CoF 分类总表列于 鲈亚目 Percoidei。,B · 合理采用,中
+113,佛罗里达,Atlantic Sturgeon,大西洋鲟（尖吻鲟）,Acipenser oxyrinchus,辐鳍鱼纲 Actinopteri,鲟形目 Acipenseriformes,未分亚目 —,鲟科 Acipenseridae,Acipenser,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+114,格陵兰,Arctic Char,北极红点鲑,Salvelinus alpinus,辐鳍鱼纲 Actinopteri,鲑形目 Salmoniformes,鲑亚目 Salmonoidei,鲑科 Salmonidae,Salvelinus,现行 CoF 分类总表列于 鲑亚目 Salmonoidei。,B · 合理采用,中
+115,格陵兰,Striped Seasnail,条纹狮子鱼（展示名）,Liparis liparis,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,杜父鱼亚目 Cottoidei,狮子鱼科 Liparidae,Liparis,现行 CoF 分类总表列于 杜父鱼亚目 Cottoidei。,B · 合理采用,中
+116,格陵兰,Greenland Halibut,格陵兰庸鲽（马舌鲽）,Reinhardtius hippoglossoides,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲽亚目 Pleuronectoidei,鲽科 Pleuronectidae,Reinhardtius,现行 CoF 分类总表列于 鲽亚目 Pleuronectoidei。,B · 合理采用,中
+117,格陵兰,Four-Horned Sculpin,四角床杜父鱼,Myoxocephalus quadricornis,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,杜父鱼亚目 Cottoidei,杜父鱼科 Cottidae,Myoxocephalus,现行 CoF 分类总表列于 杜父鱼亚目 Cottoidei。,B · 合理采用,中
+118,格陵兰,Atlantic hookear sculpin,大西洋钩杜父鱼,Artediellus atlanticus,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,杜父鱼亚目 Cottoidei,杜父鱼科 Cottidae,Artediellus,现行 CoF 分类总表列于 杜父鱼亚目 Cottoidei。,B · 合理采用,中
+119,格陵兰,Bigeye smooth-head,大眼巴杰加州平头鱼,Bajacalifornia megalops,辐鳍鱼纲 Actinopteri,平头鱼目 Alepocephaliformes,未分亚目 —,黑头鱼科 Alepocephalidae,Bajacalifornia,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,A · 高把握采用,中高
+120,格陵兰,Rock cook,小口棘隆头鱼,Centrolabrus exoletus,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,隆头鱼亚目 Labroidei,隆头鱼科 Labridae,Centrolabrus,现行 CoF 分类总表列于 隆头鱼亚目 Labroidei。,B · 合理采用,中
+121,格陵兰,Spotted wolffish,斑狼鳚,Anarhichas minor,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,绵鳚亚目 Zoarcoidei,狼鳚科 Anarhichadidae,Anarhichas,现行 CoF 分类总表列于 绵鳚亚目 Zoarcoidei。,B · 合理采用,中
+122,格陵兰,Atlantic wolffish,大西洋狼鱼,Anarhichas lupus,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,绵鳚亚目 Zoarcoidei,狼鳚科 Anarhichadidae,Anarhichas,现行 CoF 分类总表列于 绵鳚亚目 Zoarcoidei。,B · 合理采用,中
+123,格陵兰,Golden Redfish,金平鲉,Sebastes norvegicus,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲉亚目 Scorpaenoidei,平鲉科 Sebastidae,Sebastes,CoF 总表将平鲉亚科 Sebastinae 归入鲉科 Scorpaenidae（鲈形目 鲉亚目 Scorpaenoidei）；科名沿用 V22 工作口径“平鲉科 Sebastidae”。,B · 合理采用,中
+124,格陵兰,American Eel,美洲鳗鲡,Anguilla rostrata,辐鳍鱼纲 Actinopteri,鳗鲡目 Anguilliformes,鳗鲡亚目 Anguilloidei,鳗鲡科 Anguillidae,Anguilla,现行 CoF 分类总表列于 鳗鲡亚目 Anguilloidei。,B · 合理采用,中
+125,格陵兰,Atlantic Football Fish,多指鞭冠鮟鱇（大西洋足球鱼）,Himantolophus groenlandicus,辐鳍鱼纲 Actinopteri,鮟鱇目 Lophiiformes,角鮟鱇亚目 Ceratioidei,鞭冠鮟鱇科 Himantolophidae,Himantolophus,现行 CoF 分类总表列于 角鮟鱇亚目 Ceratioidei。,B · 合理采用,中
+126,格陵兰,Alfonsino,大目金眼鲷（十指金眼鲷，候选）,Beryx cf. decadactylus,辐鳍鱼纲 Actinopteri,金眼鲷目 Beryciformes,金眼鲷亚目 Berycoidei,金眼鲷科 Berycidae,Beryx,现行 CoF 分类总表列于 金眼鲷亚目 Berycoidei。,C · 保留候选/属级,中
+127,格陵兰,Tusk,单鳍鳕,Brosme brosme,辐鳍鱼纲 Actinopteri,鳕形目 Gadiformes,鳕亚目 Gadoidei,江鳕科 Lotidae,Brosme,现行 CoF 分类总表列于 鳕亚目 Gadoidei。,B · 合理采用,中
+128,格陵兰,Blackbelly rosefish,黑腹无鳔鲉,Helicolenus dactylopterus,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲉亚目 Scorpaenoidei,平鲉科 Sebastidae,Helicolenus,CoF 总表将平鲉亚科 Sebastinae 归入鲉科 Scorpaenidae（鲈形目 鲉亚目 Scorpaenoidei）；科名沿用 V22 工作口径“平鲉科 Sebastidae”。,B · 合理采用,中
+129,格陵兰,Smallspine spookfish,扁吻银鲛,Harriotta raleighana,软骨鱼纲 Holocephali,银鲛目 Chimaeriformes,未分亚目 —,长吻银鲛科 Rhinochimaeridae,Harriotta,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,A · 高把握采用,中高
+130,格陵兰,Pelican eel,宽咽鱼,Eurypharynx pelecanoides,辐鳍鱼纲 Actinopteri,鳗鲡目 Anguilliformes,鳗鲡亚目 Anguilloidei,宽咽鱼科 Eurypharyngidae,Eurypharynx,现行 CoF 分类总表列于 鳗鲡亚目 Anguilloidei。,B · 合理采用,中
+131,格陵兰,Velvet whalefish,红刺鲸口鱼（红刺须仿鲸）,Barbourisia rufa,辐鳍鱼纲 Actinopteri,金眼鲷目 Beryciformes,奇金眼鲷亚目 Stephanoberycoidei,须仿鲸科 Barbourisiidae,Barbourisia,现行 CoF 分类总表列于 奇金眼鲷亚目 Stephanoberycoidei。,B · 合理采用,中
+132,格陵兰,Rabbit fish,大西洋银鲛,Chimaera monstrosa,软骨鱼纲 Holocephali,银鲛目 Chimaeriformes,未分亚目 —,银鲛科 Chimaeridae,Chimaera,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+133,格陵兰,Iceland Catshark,冰岛光尾鲨,Apristurus laurussonii,软骨鱼纲 Elasmobranchii,真鲨目 Carcharhiniformes,真鲨亚目 Carcharhinoidei,深海猫鲨科 Pentanchidae,Apristurus,现行 CoF 分类总表列于 真鲨亚目 Carcharhinoidei。,B · 合理采用,中
+134,格陵兰,Dealfish,北极粗鳍鱼,Trachipterus arcticus,辐鳍鱼纲 Actinopteri,月鱼目 Lampriformes,未分亚目 —,粗鳍鱼科 Trachipteridae,Trachipterus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+135,格陵兰,Greenland Shark,小头睡鲨（格陵兰睡鲨）,Somniosus microcephalus,软骨鱼纲 Elasmobranchii,角鲨目 Squaliformes,未分亚目 —,睡鲨科 Somniosidae,Somniosus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+136,格陵兰,Portuguese Dogfish,腔鳞荆鲨（葡萄牙睡鲨）,Centroscymnus coelolepis,软骨鱼纲 Elasmobranchii,角鲨目 Squaliformes,未分亚目 —,睡鲨科 Somniosidae,Centroscymnus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+137,长江,Barramundi,尖吻鲈,Lates calcarifer,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,锯盖鱼亚目 Centropomoidei,尖吻鲈科 Latidae,Lates,现行 CoF 分类总表列于 锯盖鱼亚目 Centropomoidei。,A · 高把握采用,高
+138,长江,Predatory carp,红鳍鲌,Chanodichthys erythropterus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲴科 Xenocyprididae,Chanodichthys,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,A · 高把握采用,高
+139,长江,Chinese Algae Eater,双孔鱼,Gyrinocheilus aymonieri,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,双孔鱼亚目 Gyrinocheiloidei,双孔鱼科 Gyrinocheilidae,Gyrinocheilus,现行 CoF 分类总表列于 双孔鱼亚目 Gyrinocheiloidei。,D · 生态展示例外,高
+140,长江,Naked Osman,新疆裸重唇鱼（候选）,Gymnodiptychus cf. dybowskii,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲤科 Cyprinidae,Gymnodiptychus,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,D · 生态展示例外,中
+141,长江,Freshwater snapper,大斑笛鲷,Lutjanus fuscescens,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,笛鲷科 Lutjanidae,Lutjanus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,D · 生态展示例外,中
+142,长江,Bluegill,蓝鳃太阳鱼,Lepomis macrochirus,辐鳍鱼纲 Actinopteri,日鲈目 Centrarchiformes,日鲈亚目 Centrarchoidei,太阳鱼科 Centrarchidae,Lepomis,现行 CoF 分类总表列于 日鲈亚目 Centrarchoidei。,D · 生态展示例外,高
+143,长江,Silver carp,鲢,Hypophthalmichthys molitrix,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲴科 Xenocyprididae,Hypophthalmichthys,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,A · 高把握采用,高
+144,长江,Dabry de Thiersant,长薄鳅（候选）,Leptobotia cf. elongata,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鳅亚目 Cobitoidei,沙鳅科 Botiidae,Leptobotia,现行 CoF 分类总表列于 鳅亚目 Cobitoidei。,C · 保留候选/属级,中
+145,长江,Wuchang bream,团头鲂,Megalobrama amblycephala,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲴科 Xenocyprididae,Megalobrama,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,A · 高把握采用,高
+146,长江,Black carp,青鱼,Mylopharyngodon piceus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲴科 Xenocyprididae,Mylopharyngodon,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,A · 高把握采用,高
+147,长江,Bighead carp,鳙,Hypophthalmichthys nobilis,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲴科 Xenocyprididae,Hypophthalmichthys,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,A · 高把握采用,高
+148,长江,Yellow bullhead,黄真鮰（黄鮰）,Ameiurus natalis,辐鳍鱼纲 Actinopteri,鲶形目 Siluriformes,鲶亚目 Siluroidei,鮰科 Ictaluridae,Ameiurus,现行 CoF 分类总表列于 鲶亚目 Siluroidei。,D · 生态展示例外,中高
+149,长江,Chinese Banded Shark,胭脂鱼（幼鱼）,Myxocyprinus asiaticus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,亚口鱼亚目 Catostomoidei,亚口鱼科 Catostomidae,Myxocyprinus,现行 CoF 分类总表列于 亚口鱼亚目 Catostomoidei。,A · 高把握采用,高
+150,长江,Devil catfish,红魾（老挝魾，候选）,Bagarius cf. rutilus,辐鳍鱼纲 Actinopteri,鲶形目 Siluriformes,鲶亚目 Siluroidei,鮡科 Sisoridae,Bagarius,现行 CoF 分类总表列于 鲶亚目 Siluroidei。,D · 生态展示例外,中
+151,长江,Mandarin fish,鳜,Siniperca chuatsi,辐鳍鱼纲 Actinopteri,日鲈目 Centrarchiformes,日鲈亚目 Centrarchoidei,鳜科 Sinipercidae,Siniperca,现行 CoF 分类总表列于 日鲈亚目 Centrarchoidei。,A · 高把握采用,高
+152,长江,Yangtze's knife fish,刀鲚,Coilia nasus,辐鳍鱼纲 Actinopteri,鲱形目 Clupeiformes,鲱亚目 Clupeoidei,鳀科 Engraulidae,Coilia,现行 CoF 分类总表列于 鲱亚目 Clupeoidei。,A · 高把握采用,高
+153,长江,Dragonfish,美丽硬仆骨舌鱼（美丽硬骨舌鱼、金龙鱼）,Scleropages formosus,辐鳍鱼纲 Actinopteri,骨舌鱼目 Osteoglossiformes,未分亚目 —,骨舌鱼科 Osteoglossidae,Scleropages,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,D · 生态展示例外,高
+154,长江,Goldfish,金鱼,Carassius auratus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲤科 Cyprinidae,Carassius,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,D · 生态展示例外,高
+155,长江,Chinese Paddlefish,白鲟,Psephurus gladius,辐鳍鱼纲 Actinopteri,鲟形目 Acipenseriformes,未分亚目 —,匙吻鲟科 Polyodontidae,Psephurus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,D · 生态展示例外,高
+156,长江,Yellowcheek,鳡,Elopichthys bambusa,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲴科 Xenocyprididae,Elopichthys,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,A · 高把握采用,高
+157,长江,Asian mermaid,胭脂鱼（成鱼）,Myxocyprinus asiaticus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,亚口鱼亚目 Catostomoidei,亚口鱼科 Catostomidae,Myxocyprinus,现行 CoF 分类总表列于 亚口鱼亚目 Catostomoidei。,A · 高把握采用,高
+158,长江,Chinese sturgeon,中华鲟,Acipenser sinensis,辐鳍鱼纲 Actinopteri,鲟形目 Acipenseriformes,未分亚目 —,鲟科 Acipenseridae,Acipenser,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,A · 高把握采用,高
+159,长江,Giant yellow croaker,黄唇鱼,Bahaba taipingensis,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,石首鱼科 Sciaenidae,Bahaba,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,A · 高把握采用,高
+160,夏威夷,Tombo Ahi,长鳍金枪鱼,Thunnus alalunga,辐鳍鱼纲 Actinopteri,鲭形目 Scombriformes,鲭亚目 Scombroidei,鲭科 Scombridae,Thunnus,现行 CoF 分类总表列于 鲭亚目 Scombroidei。,B · 合理采用,中
+161,夏威夷,Reef triggerfish,黑带锉鳞鲀（斜带吻棘鲀）,Rhinecanthus rectangulus,辐鳍鱼纲 Actinopteri,鲀形目 Tetraodontiformes,鳞鲀亚目 Balistoidei,鳞鲀科 Balistidae,Rhinecanthus,现行 CoF 分类总表列于 鳞鲀亚目 Balistoidei。,B · 合理采用,中
+162,夏威夷,Onaga,长尾滨鲷,Etelis coruscans,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,笛鲷科 Lutjanidae,Etelis,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+163,夏威夷,Hinalea,杜佩锦鱼（候选）,Thalassoma cf. duperrey,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,隆头鱼亚目 Labroidei,隆头鱼科 Labridae,Thalassoma,现行 CoF 分类总表列于 隆头鱼亚目 Labroidei。,C · 保留候选/属级,中高
+164,夏威夷,Trumpetfish,中华管口鱼,Aulostomus chinensis,辐鳍鱼纲 Actinopteri,海龙目 Syngnathiformes,海龙亚目 Syngnathoidei,管口鱼科 Aulostomidae,Aulostomus,现行 CoF 分类总表列于 海龙亚目 Syngnathoidei。,B · 合理采用,中
+165,夏威夷,Coris,盖马氏盔鱼,Coris gaimard,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,隆头鱼亚目 Labroidei,隆头鱼科 Labridae,Coris,现行 CoF 分类总表列于 隆头鱼亚目 Labroidei。,B · 合理采用,中
+166,夏威夷,Ladyfish,夏威夷海鲢,Elops hawaiensis,辐鳍鱼纲 Actinopteri,海鲢目 Elopiformes,未分亚目 —,海鲢科 Elopidae,Elops,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+167,夏威夷,Unicornfish,单角鼻鱼（候选）,Naso cf. unicornis,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,刺尾鱼科 Acanthuridae,Naso,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,C · 保留候选/属级,中
+168,夏威夷,Sea Bass,夏威夷石斑鱼（候选）,Hyporthodus cf. quernus,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲈亚目 Percoidei,石斑鱼科 Epinephelidae,Hyporthodus,现行 CoF 分类总表列于 鲈亚目 Percoidei。,C · 保留候选/属级,中高
+169,夏威夷,Ukupalu,绿短鳍笛鲷（蓝短鳍笛鲷）,Aprion virescens,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,笛鲷科 Lutjanidae,Aprion,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+170,夏威夷,Pink snapper,丝鳍紫鱼（丝鳍姬鲷）,Pristipomoides filamentosus,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,笛鲷科 Lutjanidae,Pristipomoides,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+171,夏威夷,Spectacled parrotfish,壮绿鹦嘴鱼（眼镜鹦嘴鱼）,Chlorurus perspicillatus,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,隆头鱼亚目 Labroidei,隆头鱼科 Labridae,Chlorurus,现行 CoF 分类总表列于 隆头鱼亚目 Labroidei。,A · 高把握采用,中高
+172,夏威夷,Black durgon,黑角鳞鲀,Melichthys niger,辐鳍鱼纲 Actinopteri,鲀形目 Tetraodontiformes,鳞鲀亚目 Balistoidei,鳞鲀科 Balistidae,Melichthys,现行 CoF 分类总表列于 鳞鲀亚目 Balistoidei。,B · 合理采用,中
+173,夏威夷,Bird Wrasse,杂色尖嘴鱼（鸟吻鱼）,Gomphosus varius,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,隆头鱼亚目 Labroidei,隆头鱼科 Labridae,Gomphosus,现行 CoF 分类总表列于 隆头鱼亚目 Labroidei。,B · 合理采用,中
+174,夏威夷,Gindai,斜带紫鱼（横带姬鲷）,Pristipomoides zonatus,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,笛鲷科 Lutjanidae,Pristipomoides,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+175,夏威夷,Manini,横带刺尾鱼（条纹刺尾鱼）,Acanthurus triostegus,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,刺尾鱼科 Acanthuridae,Acanthurus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+176,夏威夷,Deepbody Boarfish,高菱鲷,Antigonia capros,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,菱鲷科 Antigoniidae,Antigonia,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+177,夏威夷,Hawaiian Pigfish,珍珠普提鱼（珍珠狐鲷）,Bodianus albotaeniatus,辐鳍鱼纲 Actinopteri,隆头鱼目 Labriformes,隆头鱼亚目 Labroidei,隆头鱼科 Labridae,Bodianus,现行 CoF 分类总表列于 隆头鱼亚目 Labroidei。,B · 合理采用,中
+178,夏威夷,Black Trevally,黑鲹,Caranx lugubris,辐鳍鱼纲 Actinopteri,鲹形目 Carangiformes,鲹亚目 Carangoidei,鲹科 Carangidae,Caranx,现行 CoF 分类总表列于 鲹亚目 Carangoidei。,B · 合理采用,中
+179,夏威夷,Weke Nono,红背拟羊鱼（红背拟须鲷）,Mulloidichthys pfluegeri,辐鳍鱼纲 Actinopteri,海龙目 Syngnathiformes,羊鱼亚目 Mulloidei,羊鱼科（须鲷科） Mullidae,Mulloidichthys,现行 CoF 分类总表列于 羊鱼亚目 Mulloidei。,A · 高把握采用,中高
+180,夏威夷,Louvar,鲯鲭,Luvarus imperialis,辐鳍鱼纲 Actinopteri,刺尾鱼目 Acanthuriformes,未分亚目 —,鲯鲭科 Luvaridae,Luvarus,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+181,夏威夷,Moonfish,小眼太平洋月鱼（候选）,Lampris cf. incognitus,辐鳍鱼纲 Actinopteri,月鱼目 Lampriformes,未分亚目 —,月鱼科 Lampridae,Lampris,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,C · 保留候选/属级,中低
+182,夏威夷,Slender Mola,斑点长翻车鲀,Ranzania laevis,辐鳍鱼纲 Actinopteri,鲀形目 Tetraodontiformes,鲀亚目 Tetraodontoidei,翻车鲀科 Molidae,Ranzania,现行 CoF 分类总表列于 鲀亚目 Tetraodontoidei。,B · 合理采用,中
+183,第聂伯河,Nase,大鼻软口鱼,Chondrostoma nasus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,雅罗鱼科 Leuciscidae,Chondrostoma,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,B · 合理采用,中
+184,第聂伯河,Bream,欧鳊,Abramis brama,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,雅罗鱼科 Leuciscidae,Abramis,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,B · 合理采用,中
+185,第聂伯河,Sleeper,葛氏鲈塘鳢,Perccottus glenii,辐鳍鱼纲 Actinopteri,虾虎鱼目 Gobiiformes,虾虎鱼亚目 Gobioidei,沙塘鳢科 Odontobutidae,Perccottus,现行 CoF 分类总表列于 虾虎鱼亚目 Gobioidei。,B · 合理采用,中
+186,第聂伯河,Carp,黑鲫（候选）,Carassius cf. carassius,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲤科 Cyprinidae,Carassius,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,C · 保留候选/属级,中
+187,第聂伯河,Ide,高体雅罗鱼（红鳍雅罗鱼）,Leuciscus idus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,雅罗鱼科 Leuciscidae,Leuciscus,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,B · 合理采用,中
+188,第聂伯河,Barbel,贪食鲃（候选）,Barbus cf. borysthenicus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲤科 Cyprinidae,Barbus,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,C · 保留候选/属级,中
+189,第聂伯河,Pumpkinseed,驼背太阳鱼（南瓜籽太阳鱼）,Lepomis gibbosus,辐鳍鱼纲 Actinopteri,日鲈目 Centrarchiformes,日鲈亚目 Centrarchoidei,太阳鱼科 Centrarchidae,Lepomis,现行 CoF 分类总表列于 日鲈亚目 Centrarchoidei。,B · 合理采用,中
+190,第聂伯河,Sichel,欧飘鱼,Pelecus cultratus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,雅罗鱼科 Leuciscidae,Pelecus,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,B · 合理采用,中
+191,第聂伯河,Pike-perch,梭鲈,Sander lucioperca,辐鳍鱼纲 Actinopteri,鲈形目 Perciformes,鲈亚目 Percoidei,河鲈科 Percidae,Sander,现行 CoF 分类总表列于 鲈亚目 Percoidei。,B · 合理采用,中
+192,第聂伯河,Roach,拟鲤,Rutilus rutilus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,雅罗鱼科 Leuciscidae,Rutilus,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,B · 合理采用,中
+193,第聂伯河,Stone loach,须条鳅,Barbatula barbatula,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鳅亚目 Cobitoidei,条鳅科 Nemacheilidae,Barbatula,现行 CoF 分类总表列于 鳅亚目 Cobitoidei。,B · 合理采用,中
+194,第聂伯河,Grass carp,草鱼,Ctenopharyngodon idella,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,鲴科 Xenocyprididae,Ctenopharyngodon,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,D · 生态展示例外,中
+195,第聂伯河,Weatherfish,纵带泥鳅（欧洲泥鳅）,Misgurnus fossilis,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鳅亚目 Cobitoidei,鳅科 Cobitidae,Misgurnus,现行 CoF 分类总表列于 鳅亚目 Cobitoidei。,B · 合理采用,中
+196,第聂伯河,Asp,赤梢鱼,Leuciscus aspius,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,雅罗鱼科 Leuciscidae,Leuciscus,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,B · 合理采用,中
+197,第聂伯河,Zope,上口欧鳊（蓝鳊）,Ballerus ballerus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,雅罗鱼科 Leuciscidae,Ballerus,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,B · 合理采用,中
+198,第聂伯河,Rudd,红眼鱼,Scardinius erythrophthalmus,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,雅罗鱼科 Leuciscidae,Scardinius,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,B · 合理采用,中
+199,第聂伯河,Tench,丁鱥,Tinca tinca,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,丁鱥科 Tincidae,Tinca,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,B · 合理采用,中
+200,第聂伯河,Ukrainian Brook Lamprey,乌克兰七鳃鳗,Eudontomyzon mariae,七鳃鳗纲 Petromyzonti,七鳃鳗目 Petromyzontiformes,未分亚目 —,七鳃鳗科 Petromyzontidae,Eudontomyzon,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+201,第聂伯河,Northern Pike,白斑狗鱼,Esox lucius,辐鳍鱼纲 Actinopteri,鲑形目 Salmoniformes,狗鱼亚目 Esocoidei,狗鱼科 Esocidae,Esox,现行 CoF 分类总表列于 狗鱼亚目 Esocoidei。,B · 合理采用,中
+202,第聂伯河,Sterlet,小体鲟,Acipenser ruthenus,辐鳍鱼纲 Actinopteri,鲟形目 Acipenseriformes,未分亚目 —,鲟科 Acipenseridae,Acipenser,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,B · 合理采用,中
+203,第聂伯河,Kutum,帕色拟鲤（候选）,Rutilus cf. kutum,辐鳍鱼纲 Actinopteri,鲤形目 Cypriniformes,鲤亚目 Cyprinoidei,雅罗鱼科 Leuciscidae,Rutilus,现行 CoF 分类总表列于 鲤亚目 Cyprinoidei。,D · 生态展示例外,中
+204,第聂伯河,Paddlefish,匙吻鲟,Polyodon spathula,辐鳍鱼纲 Actinopteri,鲟形目 Acipenseriformes,未分亚目 —,匙吻鲟科 Polyodontidae,Polyodon,现行 CoF 分类总表未在本目下单列亚目，按统一规则记“未分亚目 —”。,D · 生态展示例外,中
+205,第聂伯河,Wels catfish,欧鲶（欧洲巨鲶）,Silurus glanis,辐鳍鱼纲 Actinopteri,鲶形目 Siluriformes,鲶亚目 Siluroidei,鲶科 Siluridae,Silurus,现行 CoF 分类总表列于 鲶亚目 Siluroidei。,B · 合理采用,中
